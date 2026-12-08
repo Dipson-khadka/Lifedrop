@@ -1,0 +1,1982 @@
+
+/* ==============================
+   LIFEDROP - MAIN STYLESHEET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e63946;
+    --primary-dark: #c92535;
+    --dark: #20232a;
+    --gray: #666;
+    --light: #fff5f5;
+    --white: #ffffff;
+    --border: #eeeeee;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--primary);
+}
+
+.navbar nav .nav-login {
+    background: var(--primary);
+    color: white;
+    padding: 10px 23px;
+    border-radius: 7px;
+}
+
+.navbar nav .nav-login:hover {
+    background: var(--primary-dark);
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 7%;
+    background: var(--light);
+    min-height: 580px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 580px;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--primary);
+    background: #ffe2e4;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-content p {
+    color: var(--gray);
+    font-size: 17px;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 7px;
+    padding: 13px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    color: white;
+    background: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    color: white;
+    background: var(--primary);
+}
+
+.btn-white {
+    background: white;
+    color: var(--primary);
+}
+
+.btn-white:hover {
+    background: #ffe2e4;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+    max-width: 540px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 20px;
+    left: -25px;
+    background: white;
+    padding: 17px 22px;
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card small {
+    color: var(--gray);
+}
+
+.heart {
+    color: var(--primary);
+    font-size: 32px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 35px 7%;
+    border-bottom: 1px solid var(--border);
+    gap: 20px;
+}
+
+.stats h2 {
+    font-size: 32px;
+    color: var(--primary);
+}
+
+.stats p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 75px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--gray);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 35px 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #20232a;
+    color: white;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer p {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #cccccc;
+}
+
+footer .copyright {
+    font-size: 12px;
+    margin-top: 18px;
+    color: #999;
+}
+
+/* FORM PAGES */
+
+.form-page {
+    min-height: 75vh;
+    background: var(--light);
+    padding: 55px 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(0,0,0,0.07);
+}
+
+.form-card .section-heading h1 {
+    font-size: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(230,57,70,0.1);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.form-note a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.message.success {
+    color: #16834a;
+}
+
+.message.error {
+    color: var(--primary);
+}
+
+/* DONOR SEARCH */
+
+.page-container {
+    min-height: 75vh;
+    padding: 60px 7%;
+}
+
+.search-panel {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+    padding: 25px;
+    background: var(--light);
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.search-panel .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.result-count {
+    margin-bottom: 20px;
+    color: var(--gray);
+    font-weight: 600;
+}
+
+.donor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.donor-card {
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.donor-card:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transform: translateY(-4px);
+}
+
+.blood-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffe2e4;
+    color: var(--primary);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.donor-card h3 {
+    margin-bottom: 8px;
+}
+
+.donor-card p {
+    font-size: 14px;
+    color: var(--gray);
+    margin: 5px 0;
+}
+
+.donor-card .btn {
+    margin-top: 18px;
+    width: 100%;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .floating-card {
+        left: 10px;
+    }
+
+    .donor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 15px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero-image img {
+        height: 270px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+    }
+
+    .stats > div {
+        min-width: 40%;
+    }
+
+    .feature-grid,
+    .donor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .section-heading h1,
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .search-panel {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-card {
+        padding: 25px 18px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+}
+
+.sample-note {
+    display: block;
+    margin-top: 18px;
+    color: #999;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* =====================================
+   MODERN LIFEDROP REGISTRATION DESIGN
+===================================== */
+
+.registration-body {
+    background: #fff8f8;
+}
+
+/* Main layout */
+
+.registration-section {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    min-height: 760px;
+    padding: 35px 5%;
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* LEFT IMAGE SECTION */
+
+.registration-info {
+    position: relative;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(90, 8, 20, 0.40),
+            rgba(90, 8, 20, 0.88)
+        ),
+        url("https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=1200&q=85");
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    overflow: hidden;
+    color: white;
+    min-height: 650px;
+}
+
+.registration-overlay {
+    min-height: 100%;
+    padding: 65px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.registration-tag {
+    display: inline-block;
+    width: fit-content;
+    padding: 9px 15px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.registration-info h1 {
+    font-size: clamp(38px, 4vw, 53px);
+    line-height: 1.17;
+    margin-bottom: 22px;
+    color: white;
+}
+
+.registration-info h1 span {
+    color: #ffb6bd;
+}
+
+.registration-info > .registration-overlay > p {
+    color: #f4dddd;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 430px;
+    margin-bottom: 35px;
+}
+
+/* Benefits */
+
+.registration-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.benefit-item > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 35px;
+    height: 35px;
+    background: white;
+    color: #e63946;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.benefit-item h3 {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.benefit-item p {
+    color: #f4dada;
+    font-size: 13px;
+}
+
+.registration-quote {
+    margin-top: 45px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    color: #ffe0e3;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* RIGHT FORM SECTION */
+
+.registration-form-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+.registration-card {
+    background: white;
+    width: 100%;
+    max-width: 570px;
+    padding: 35px 42px;
+    border-radius: 20px;
+    box-shadow: 0 12px 45px rgba(125, 25, 40, 0.08);
+    border: 1px solid #f4e7e7;
+}
+
+/* Form heading */
+
+.registration-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.form-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0f1;
+    color: #e63946;
+    font-size: 29px;
+    border-radius: 15px;
+    margin: 0 auto 16px;
+}
+
+.registration-heading .tag {
+    margin-bottom: 12px;
+}
+
+.registration-heading h2 {
+    font-size: 27px;
+    color: #24242c;
+    margin-bottom: 7px;
+}
+
+.registration-heading p {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.7;
+}
+
+/* Input fields */
+
+.registration-card .form-group {
+    margin-bottom: 17px;
+    gap: 8px;
+}
+
+.registration-card .form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #35353d;
+}
+
+.registration-card .form-group input,
+.registration-card .form-group select {
+    padding: 13px 15px;
+    border: 1px solid #e9e5e5;
+    border-radius: 9px;
+    font-size: 13px;
+    background: #fffdfd;
+    color: #333;
+    transition: all 0.25s ease;
+}
+
+.registration-card .form-group input::placeholder {
+    color: #aaa;
+}
+
+.registration-card .form-group input:focus,
+.registration-card .form-group select:focus {
+    outline: none;
+    border-color: #e63946;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(230,57,70,0.09);
+}
+
+/* Two-column fields */
+
+.registration-card .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Submit button */
+
+.register-submit {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(135deg, #ef4654, #cf2538);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 7px;
+    box-shadow: 0 6px 15px rgba(230,57,70,0.2);
+    transition: 0.3s;
+}
+
+.register-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(230,57,70,0.3);
+}
+
+.register-submit span {
+    font-size: 20px;
+}
+
+/* Login link */
+
+.registration-login {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #888;
+}
+
+.registration-login a {
+    color: #e63946;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+.registration-login a:hover {
+    text-decoration: underline;
+}
+
+.registration-footer {
+    border-top: 1px solid #f0eeee;
+    margin-top: 25px;
+    padding-top: 17px;
+    text-align: center;
+    font-size: 11px;
+    color: #999;
+}
+
+/* Registration responsive design */
+
+@media (max-width: 1050px) {
+    .registration-section {
+        grid-template-columns: 1fr 1fr;
+        padding: 25px 3%;
+        gap: 20px;
+    }
+
+    .registration-overlay {
+        padding: 40px 25px;
+    }
+
+    .registration-card {
+        padding: 30px 25px;
+    }
+
+    .registration-info h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 750px) {
+    .registration-section {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .registration-info {
+        min-height: 480px;
+    }
+
+    .registration-overlay {
+        padding: 45px 30px;
+    }
+
+    .registration-info h1 {
+        font-size: 38px;
+    }
+
+    .registration-form-area {
+        padding: 10px 0 25px;
+    }
+
+    .registration-card {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+    .registration-section {
+        padding: 12px;
+    }
+
+    .registration-info {
+        min-height: 430px;
+    }
+
+    .registration-overlay {
+        padding: 30px 22px;
+    }
+
+    .registration-info h1 {
+        font-size: 33px;
+    }
+
+    .registration-card {
+        padding: 25px 18px;
+    }
+
+    .registration-card .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registration-heading h2 {
+        font-size: 24px;
+    }
+}
+
+/* ==========================================
+   LIFEDROP - PREMIUM REGISTRATION EXPERIENCE
+========================================== */
+
+.registration-body {
+    background:
+        radial-gradient(circle at 10% 15%, #ffe0e4 0, transparent 30%),
+        radial-gradient(circle at 90% 80%, #ffdce1 0, transparent 30%),
+        #fff7f8;
+}
+
+/* Main registration background */
+
+.registration-section {
+    position: relative;
+    isolation: isolate;
+    padding: 55px 6%;
+    gap: 55px;
+    background:
+        linear-gradient(135deg, #fff7f8, #fff0f2, #ffffff);
+}
+
+/* Decorative background circles */
+
+.registration-section::before,
+.registration-section::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.registration-section::before {
+    width: 280px;
+    height: 280px;
+    background: rgba(230, 57, 70, 0.07);
+    top: 30px;
+    right: 5%;
+}
+
+.registration-section::after {
+    width: 200px;
+    height: 200px;
+    background: rgba(230, 57, 70, 0.06);
+    bottom: 20px;
+    left: 30%;
+}
+
+/* Left visual panel */
+
+.registration-info {
+    border-radius: 28px;
+    box-shadow: 0 25px 65px rgba(135, 24, 40, 0.17);
+    min-height: 700px;
+    background-position: center;
+    transition: 0.4s ease;
+}
+
+.registration-info:hover {
+    box-shadow: 0 30px 75px rgba(135, 24, 40, 0.23);
+}
+
+.registration-overlay {
+    padding: 65px 50px;
+    background: linear-gradient(
+        180deg,
+        rgba(65, 5, 15, 0.15),
+        rgba(65, 5, 15, 0.35)
+    );
+}
+
+/* Right side background */
+
+.registration-form-area {
+    position: relative;
+    padding: 25px 0;
+}
+
+/* Registration card */
+
+.registration-card {
+    position: relative;
+    width: 100%;
+    max-width: 590px;
+    padding: 42px 45px;
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow:
+        0 20px 60px rgba(150, 40, 55, 0.10),
+        0 4px 15px rgba(150, 40, 55, 0.04);
+}
+
+/* Heading */
+
+.registration-heading {
+    margin-bottom: 32px;
+}
+
+.form-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+
+    background: linear-gradient(135deg, #fff0f1, #ffdce1);
+    color: #e63946;
+
+    font-size: 34px;
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.12);
+}
+
+.registration-heading h2 {
+    font-size: 30px;
+    letter-spacing: -0.7px;
+    color: #27232a;
+}
+
+.registration-heading p {
+    font-size: 14px;
+    max-width: 370px;
+    margin: 8px auto 0;
+}
+
+/* Input arrangement */
+
+.registration-card form {
+    width: 100%;
+}
+
+.registration-card .form-group {
+    width: 100%;
+    margin-bottom: 21px;
+    gap: 9px;
+}
+
+.registration-card .form-group label {
+    font-size: 13px;
+    color: #35303a;
+    letter-spacing: 0.2px;
+}
+
+.registration-card .form-group input,
+.registration-card .form-group select {
+    width: 100%;
+    height: 51px;
+    padding: 0 16px;
+
+    background: #faf9fa;
+    border: 1px solid #e9e4e7;
+    border-radius: 11px;
+
+    color: #302c33;
+    font-size: 14px;
+
+    transition: all 0.25s ease;
+}
+
+/* Input hover */
+
+.registration-card .form-group input:hover,
+.registration-card .form-group select:hover {
+    border-color: #e9a0a7;
+    background: #fff;
+}
+
+/* Input focus */
+
+.registration-card .form-group input:focus,
+.registration-card .form-group select:focus {
+    background: #fff;
+    border: 1px solid #e63946;
+    outline: none;
+
+    box-shadow:
+        0 0 0 4px rgba(230, 57, 70, 0.09),
+        0 3px 10px rgba(230, 57, 70, 0.04);
+}
+
+/* Better placeholder */
+
+.registration-card input::placeholder {
+    color: #aaa2a8;
+    font-size: 13px;
+}
+
+/* Age and blood group alignment */
+
+.registration-card .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+/* Password field */
+
+#donorPassword {
+    letter-spacing: 1px;
+}
+
+/* Submit button */
+
+.register-submit {
+    height: 54px;
+    border-radius: 11px;
+    margin-top: 8px;
+
+    background: linear-gradient(110deg, #ed4352, #c91f36);
+
+    box-shadow:
+        0 8px 20px rgba(230, 57, 70, 0.20);
+
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+.register-submit:hover {
+    background: linear-gradient(110deg, #d92f42, #b91d32);
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(230, 57, 70, 0.28);
+}
+
+/* Message */
+
+.registration-card .message {
+    line-height: 1.5;
+    padding: 0 5px;
+}
+
+/* Login section */
+
+.registration-login {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+}
+
+.registration-login a {
+    color: #df3344;
+    font-weight: 700;
+}
+
+/* Bottom note */
+
+.registration-footer {
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #aaa;
+    line-height: 1.7;
+}
+
+/* Animation */
+
+@keyframes registerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.registration-card {
+    animation: registerAppear 0.7s ease;
+}
+
+.registration-info {
+    animation: registerAppear 0.8s ease;
+}
+
+/* Mobile */
+
+@media (max-width: 750px) {
+
+    .registration-section {
+        padding: 25px 16px;
+        gap: 30px;
+    }
+
+    .registration-info {
+        min-height: 520px;
+    }
+
+    .registration-card {
+        padding: 30px 22px;
+    }
+
+    .registration-heading h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .registration-card .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registration-info {
+        min-height: 460px;
+    }
+
+    .registration-card {
+        padding: 25px 18px;
+    }
+}
+
+/* ==========================================
+   LIFEDROP - PREMIUM REGISTRATION EXPERIENCE
+========================================== */
+
+.registration-body {
+    background:
+        radial-gradient(circle at 10% 15%, #ffe0e4 0, transparent 30%),
+        radial-gradient(circle at 90% 80%, #ffdce1 0, transparent 30%),
+        #fff7f8;
+}
+
+/* Main registration background */
+
+.registration-section {
+    position: relative;
+    isolation: isolate;
+    padding: 55px 6%;
+    gap: 55px;
+    background:
+        linear-gradient(135deg, #fff7f8, #fff0f2, #ffffff);
+}
+
+/* Decorative background circles */
+
+.registration-section::before,
+.registration-section::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.registration-section::before {
+    width: 280px;
+    height: 280px;
+    background: rgba(230, 57, 70, 0.07);
+    top: 30px;
+    right: 5%;
+}
+
+.registration-section::after {
+    width: 200px;
+    height: 200px;
+    background: rgba(230, 57, 70, 0.06);
+    bottom: 20px;
+    left: 30%;
+}
+
+/* Left visual panel */
+
+.registration-info {
+    border-radius: 28px;
+    box-shadow: 0 25px 65px rgba(135, 24, 40, 0.17);
+    min-height: 700px;
+    background-position: center;
+    transition: 0.4s ease;
+}
+
+.registration-info:hover {
+    box-shadow: 0 30px 75px rgba(135, 24, 40, 0.23);
+}
+
+.registration-overlay {
+    padding: 65px 50px;
+    background: linear-gradient(
+        180deg,
+        rgba(65, 5, 15, 0.15),
+        rgba(65, 5, 15, 0.35)
+    );
+}
+
+/* Right side background */
+
+.registration-form-area {
+    position: relative;
+    padding: 25px 0;
+}
+
+/* Registration card */
+
+.registration-card {
+    position: relative;
+    width: 100%;
+    max-width: 590px;
+    padding: 42px 45px;
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow:
+        0 20px 60px rgba(150, 40, 55, 0.10),
+        0 4px 15px rgba(150, 40, 55, 0.04);
+}
+
+/* Heading */
+
+.registration-heading {
+    margin-bottom: 32px;
+}
+
+.form-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+
+    background: linear-gradient(135deg, #fff0f1, #ffdce1);
+    color: #e63946;
+
+    font-size: 34px;
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.12);
+}
+
+.registration-heading h2 {
+    font-size: 30px;
+    letter-spacing: -0.7px;
+    color: #27232a;
+}
+
+.registration-heading p {
+    font-size: 14px;
+    max-width: 370px;
+    margin: 8px auto 0;
+}
+
+/* Input arrangement */
+
+.registration-card form {
+    width: 100%;
+}
+
+.registration-card .form-group {
+    width: 100%;
+    margin-bottom: 21px;
+    gap: 9px;
+}
+
+.registration-card .form-group label {
+    font-size: 13px;
+    color: #35303a;
+    letter-spacing: 0.2px;
+}
+
+.registration-card .form-group input,
+.registration-card .form-group select {
+    width: 100%;
+    height: 51px;
+    padding: 0 16px;
+
+    background: #faf9fa;
+    border: 1px solid #e9e4e7;
+    border-radius: 11px;
+
+    color: #302c33;
+    font-size: 14px;
+
+    transition: all 0.25s ease;
+}
+
+/* Input hover */
+
+.registration-card .form-group input:hover,
+.registration-card .form-group select:hover {
+    border-color: #e9a0a7;
+    background: #fff;
+}
+
+/* Input focus */
+
+.registration-card .form-group input:focus,
+.registration-card .form-group select:focus {
+    background: #fff;
+    border: 1px solid #e63946;
+    outline: none;
+
+    box-shadow:
+        0 0 0 4px rgba(230, 57, 70, 0.09),
+        0 3px 10px rgba(230, 57, 70, 0.04);
+}
+
+/* Better placeholder */
+
+.registration-card input::placeholder {
+    color: #aaa2a8;
+    font-size: 13px;
+}
+
+/* Age and blood group alignment */
+
+.registration-card .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+/* Password field */
+
+#donorPassword {
+    letter-spacing: 1px;
+}
+
+/* Submit button */
+
+.register-submit {
+    height: 54px;
+    border-radius: 11px;
+    margin-top: 8px;
+
+    background: linear-gradient(110deg, #ed4352, #c91f36);
+
+    box-shadow:
+        0 8px 20px rgba(230, 57, 70, 0.20);
+
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+.register-submit:hover {
+    background: linear-gradient(110deg, #d92f42, #b91d32);
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(230, 57, 70, 0.28);
+}
+
+/* Message */
+
+.registration-card .message {
+    line-height: 1.5;
+    padding: 0 5px;
+}
+
+/* Login section */
+
+.registration-login {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+}
+
+.registration-login a {
+    color: #df3344;
+    font-weight: 700;
+}
+
+/* Bottom note */
+
+.registration-footer {
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #aaa;
+    line-height: 1.7;
+}
+
+/* Animation */
+
+@keyframes registerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.registration-card {
+    animation: registerAppear 0.7s ease;
+}
+
+.registration-info {
+    animation: registerAppear 0.8s ease;
+}
+
+/* Mobile */
+
+@media (max-width: 750px) {
+
+    .registration-section {
+        padding: 25px 16px;
+        gap: 30px;
+    }
+
+    .registration-info {
+        min-height: 520px;
+    }
+
+    .registration-card {
+        padding: 30px 22px;
+    }
+
+    .registration-heading h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .registration-card .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registration-info {
+        min-height: 460px;
+    }
+
+    .registration-card {
+        padding: 25px 18px;
+    }
+}
+
+
+
+/* =========================================================
+   LIFEDROP - SHARED PREMIUM UI FOR ALL WEBSITE PAGES
+   Existing form IDs and JavaScript hooks are preserved.
+========================================================= */
+
+:root {
+    --primary: #e63946;
+    --primary-dark: #c92535;
+    --dark: #25232b;
+    --gray: #706b73;
+    --light: #fff5f6;
+    --white: #ffffff;
+    --border: #f0e5e7;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    color: #29252d;
+    background:
+        radial-gradient(circle at 8% 12%, rgba(255, 218, 224, .55), transparent 27%),
+        radial-gradient(circle at 92% 82%, rgba(255, 226, 230, .5), transparent 25%),
+        #fffafb;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+    min-height: 78px;
+    padding: 14px clamp(20px, 6vw, 90px);
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(230,57,70,.07);
+    box-shadow: 0 8px 30px rgba(79, 28, 38, .055);
+    position: sticky;
+    top: 0;
+}
+
+.logo { letter-spacing: -.8px; }
+.navbar nav { gap: clamp(12px, 2vw, 27px); }
+.navbar nav a {
+    position: relative;
+    padding: 9px 0;
+    font-size: 13px;
+    transition: color .2s ease, transform .2s ease;
+}
+.navbar nav a:not(.nav-login)::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 100%; bottom: 2px;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 5px;
+    transition: right .25s ease;
+}
+.navbar nav a:not(.nav-login):hover::after,
+.navbar nav a:not(.nav-login).active::after { right: 0; }
+.navbar nav .nav-login {
+    padding: 11px 22px;
+    border-radius: 999px;
+    box-shadow: 0 7px 18px rgba(230,57,70,.2);
+}
+.navbar nav .nav-login:hover { transform: translateY(-2px); }
+
+.tag {
+    background: #ffe8eb;
+    color: #cf2d3d;
+    border: 1px solid rgba(230,57,70,.08);
+}
+
+.btn {
+    border-radius: 12px;
+    padding: 14px 24px;
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+}
+.btn-primary {
+    background: linear-gradient(115deg, #ef4b59, #ca2639);
+    box-shadow: 0 9px 22px rgba(207,42,59,.2);
+}
+.btn-primary:hover {
+    background: linear-gradient(115deg, #df3547, #b91e32);
+    box-shadow: 0 13px 26px rgba(207,42,59,.26);
+}
+.btn-outline {
+    border-width: 1.5px;
+    border-radius: 12px;
+    background: rgba(255,255,255,.65);
+}
+.btn-outline:hover { transform: translateY(-2px); }
+
+/* HOME PAGE */
+.home-page .hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 620px;
+    padding: 85px clamp(24px, 7vw, 110px);
+    gap: 65px;
+    background:
+        radial-gradient(circle at 80% 15%, rgba(255,255,255,.95), transparent 32%),
+        linear-gradient(125deg, #fff0f2 0%, #fff8f8 55%, #ffe8eb 100%);
+}
+.home-page .hero::before {
+    content: "";
+    position: absolute;
+    width: 380px; height: 380px;
+    border: 1px solid rgba(230,57,70,.1);
+    border-radius: 50%;
+    right: -130px; top: -150px;
+    box-shadow: 0 0 0 35px rgba(230,57,70,.025), 0 0 0 75px rgba(230,57,70,.02);
+}
+.home-page .hero-content { position: relative; z-index: 1; }
+.home-page .hero h1 {
+    color: #28232b;
+    font-size: clamp(42px, 5.2vw, 66px);
+    letter-spacing: -2px;
+    line-height: 1.08;
+}
+.home-page .hero h1 span {
+    color: #df3547;
+    text-shadow: 0 7px 24px rgba(230,57,70,.12);
+}
+.home-page .hero-content p {
+    font-size: 17px;
+    line-height: 1.85;
+    color: #716a72;
+}
+.home-page .hero-image img {
+    height: 420px;
+    border-radius: 28px;
+    border: 8px solid rgba(255,255,255,.8);
+    box-shadow: 0 24px 60px rgba(95,35,45,.18);
+}
+.home-page .floating-card {
+    bottom: 26px; left: -28px;
+    padding: 18px 23px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(60,25,30,.14);
+}
+.home-page .stats {
+    background: rgba(255,255,255,.9);
+    padding: 36px 7%;
+    border-bottom: 1px solid #f5e6e8;
+}
+.home-page .stats > div {
+    min-width: 150px;
+    padding: 10px 24px;
+}
+.home-page .stats h2 { font-size: 36px; letter-spacing: -1px; }
+.home-page .section { padding: 90px 7%; }
+.home-page .section-heading h2 { letter-spacing: -.8px; font-size: clamp(28px, 3vw, 38px); }
+.home-page .feature-card {
+    position: relative;
+    overflow: hidden;
+    padding: 38px 28px;
+    background: rgba(255,255,255,.88);
+    border: 1px solid #f3e4e6;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(75,35,42,.045);
+}
+.home-page .feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ef5360, #ffc0c7);
+}
+.home-page .feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 42px rgba(130,42,55,.11);
+}
+.home-page .feature-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 68px; height: 68px;
+    border-radius: 22px;
+    background: #fff0f2;
+    margin-bottom: 20px;
+}
+.home-page .cta {
+    margin: 0 6% 75px;
+    padding: 65px 25px;
+    border-radius: 28px;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,.18), transparent 30%),
+        linear-gradient(120deg, #ed4655, #bd1f35);
+    box-shadow: 0 20px 50px rgba(190,34,54,.2);
+}
+.home-page .cta h2 { font-size: clamp(28px, 3vw, 38px); }
+
+/* DONOR DIRECTORY */
+.donors-page .page-container {
+    min-height: 78vh;
+    padding: 65px clamp(20px, 7vw, 100px) 85px;
+}
+.donors-page .section-heading { margin-bottom: 35px; }
+.donors-page .section-heading h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    letter-spacing: -1px;
+}
+.donors-page .search-panel {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr auto;
+    align-items: end;
+    gap: 20px;
+    padding: 28px;
+    background: rgba(255,255,255,.92);
+    border: 1px solid #f2e2e5;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(80,30,40,.07);
+}
+.donors-page .search-panel .btn { min-height: 49px; white-space: nowrap; }
+.donors-page .donor-card {
+    position: relative;
+    background: rgba(255,255,255,.94);
+    border: 1px solid #f0e4e6;
+    border-radius: 20px;
+    padding: 27px;
+    box-shadow: 0 10px 28px rgba(65,30,38,.045);
+}
+.donors-page .donor-card:hover {
+    border-color: #f3b8bf;
+    box-shadow: 0 18px 38px rgba(130,42,55,.11);
+}
+.donors-page .blood-badge {
+    width: 60px; height: 60px;
+    border-radius: 19px;
+    background: linear-gradient(135deg, #ffe9ec, #ffd4da);
+    box-shadow: inset 0 0 0 1px rgba(230,57,70,.06);
+}
+.donors-page .donor-card h3 { font-size: 19px; }
+.donors-page .result-count {
+    padding: 5px 2px;
+    color: #716a72;
+}
+
+/* REQUEST AND LOGIN PAGES */
+.form-page {
+    min-height: calc(100vh - 150px);
+    padding: 75px 20px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255,205,213,.55), transparent 28%),
+        radial-gradient(circle at 85% 80%, rgba(255,220,225,.7), transparent 28%),
+        linear-gradient(135deg, #fff7f8, #fff0f2 55%, #fffafb);
+}
+.form-page::before,
+.form-page::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    background: rgba(230,57,70,.055);
+}
+.form-page::before { width: 260px; height: 260px; top: 25px; left: -100px; }
+.form-page::after { width: 330px; height: 330px; bottom: -140px; right: -100px; }
+.form-card {
+    position: relative;
+    z-index: 1;
+    max-width: 620px;
+    padding: 42px clamp(24px, 5vw, 48px);
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 25px;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 22px 65px rgba(130,40,55,.12);
+    animation: registerAppear .6s ease both;
+}
+.form-card .section-heading { margin-bottom: 32px; }
+.form-card .section-heading h1 {
+    font-size: clamp(28px, 4vw, 36px);
+    letter-spacing: -.8px;
+}
+.form-card .section-heading p { color: #777079; }
+.form-card .form-group { gap: 9px; margin-bottom: 21px; }
+.form-card .form-group label {
+    font-size: 13px;
+    color: #39333b;
+    letter-spacing: .15px;
+}
+.form-card .form-group input,
+.form-card .form-group select {
+    min-height: 52px;
+    padding: 0 16px;
+    border: 1px solid #e9e1e4;
+    border-radius: 12px;
+    background: #fcfafb;
+    color: #302b33;
+    transition: .2s ease;
+}
+.form-card .form-group input:hover,
+.form-card .form-group select:hover { border-color: #e9a0a8; background: #fff; }
+.form-card .form-group input:focus,
+.form-card .form-group select:focus {
+    border-color: #e63946;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(230,57,70,.09);
+}
+.form-card .btn-full {
+    min-height: 53px;
+    border-radius: 12px;
+    margin-top: 5px;
+}
+.form-card .form-note { margin-top: 24px; }
+.form-card .form-note a { color: #d52d40; }
+.form-card .message { line-height: 1.55; }
+
+/* FOOTER */
+footer {
+    padding: 38px 20px;
+    background: #27232b;
+    color: #fff;
+}
+footer .logo { color: #fff; }
+footer p { color: #d4cbd0; }
+footer .copyright { color: #a99fa5; }
+
+/* Registration page shares the same navigation/footer treatment */
+.registration-body { background: #fff7f8; }
+.registration-body .navbar { position: sticky; }
+.registration-section {
+    min-height: 80vh;
+    align-items: stretch;
+}
+.registration-card .form-group input,
+.registration-card .form-group select { min-height: 51px; }
+
+/* RESPONSIVE */
+@media (max-width: 950px) {
+    .home-page .hero { padding: 65px 6%; gap: 40px; }
+    .home-page .hero-image { max-width: 100%; width: 100%; }
+    .donors-page .donor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+    .navbar { position: relative; padding: 17px 18px; }
+    .navbar nav { gap: 8px 15px; }
+    .navbar nav a { font-size: 12px; }
+    .navbar nav .nav-login { padding: 8px 15px; }
+    .home-page .hero { padding: 55px 22px; text-align: center; }
+    .home-page .hero-buttons { justify-content: center; }
+    .home-page .hero-image img { height: 300px; }
+    .home-page .floating-card { left: 8px; bottom: 12px; }
+    .home-page .stats { flex-wrap: wrap; gap: 12px; }
+    .home-page .stats > div { min-width: 110px; padding: 8px; }
+    .home-page .section { padding: 60px 20px; }
+    .home-page .feature-grid { grid-template-columns: 1fr; }
+    .home-page .cta { margin: 0 18px 55px; padding: 48px 20px; }
+    .donors-page .page-container { padding: 48px 18px 65px; }
+    .donors-page .search-panel { grid-template-columns: 1fr; padding: 21px; }
+    .donors-page .donor-grid { grid-template-columns: 1fr; }
+    .form-page { padding: 48px 16px; }
+    .form-card { padding: 30px 22px; }
+}
+@media (max-width: 480px) {
+    .navbar nav { gap: 7px 11px; }
+    .navbar nav a { font-size: 11px; }
+    .form-row { grid-template-columns: 1fr; gap: 0; }
+}
